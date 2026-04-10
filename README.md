@@ -1,7 +1,3 @@
-Harika, verdiğin şablonu ve görsel öğeleri kullanarak AraBeniAskim.py (Call Bomber) scriptin için profesyonel ve zengin içerikli bir README.md dosyası hazırladım.
-
-Aşağıdaki metni kopyalayıp doğrudan kullanabilirsin:
-
 AraBeniAskim Call Bomber 🥇
 AraBeniAskim, Telz API altyapısını kullanarak belirtilen numaralara otomatik doğrulama aramaları gönderen, gelişmiş bir ağ test ve call-bomber aracıdır.
 
